@@ -81,4 +81,4 @@
   <img src="https://streak-stats.demolab.com?user=rymameuri&hide_border=true&background=0D1117&ring=B5352F&fire=D9A441&currStreakLabel=F6DDC2&sideLabels=D9A441&currStreakNum=F6DDC2&sideNums=F6DDC2&dates=E9B7A5"/>
 </p>
 
-<p align="center"><sub>woven with 🧶 and a lot of coffee</sub></p>
+<p align="center"><sub>woven with 🧶 and a lot of redbull</sub></p>
